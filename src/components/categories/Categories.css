@@ -1,0 +1,101 @@
+/* Category Section */
+.categories {
+margin-top: -6rem;
+     background-color: #ebeaeae2;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* Title */
+.at-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 50px;
+
+  background: linear-gradient(90deg, #000000, #444444, #000000);
+  background-size: 200% auto;
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+
+  animation: textFlow 4s linear infinite;
+}
+
+/* Animated underline */
+.at-title::after {
+  content: "";
+  width: 100px;
+  height: 3px;
+  background: linear-gradient(90deg, #000, #777);
+  display: block;
+  margin: 12px auto 0;
+  border-radius: 10px;
+}
+
+/* Title animation */
+@keyframes textFlow {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+
+/* Wrapper */
+.cat-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 35px;
+  flex-wrap: wrap;
+}
+
+/* Category card */
+.cat-item {
+      width: 202px;
+    height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+/* Category name box */
+.cat-name {
+  width: 78%;
+  height: 86%;
+  background: #57a71a;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 1px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.2);
+
+  /* box-shadow:
+    0 10px 25px rgba(0,0,0,0.8),
+    inset 0 0 8px rgba(255,255,255,0.05); */
+
+  transition: all 0.35s ease;
+}
+
+/* Hover futuristic effect */
+.cat-name:hover {
+  transform: translateY(-4px) scale(1.07);
+
+  box-shadow:
+    0 0 15px rgba(255,255,255,0.6),
+    0 0 30px rgba(255,255,255,0.3);
+}
+
+/* Loading text */
+.loading {
+  color: black;
+  font-size: 16px;
+}
+

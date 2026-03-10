@@ -1,0 +1,125 @@
+/* Full screen container with gradient */
+.success-container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f0fdf4, #d1fae5);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Floating soft shapes */
+.floating-shape {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.3;
+  animation: pulse 4s infinite alternate;
+}
+
+.shape-top-left {
+  width: 300px;
+  height: 300px;
+  background-color: #bbf7d0;
+  top: -150px;
+  left: -150px;
+}
+
+.shape-bottom-right {
+  width: 400px;
+  height: 400px;
+  background-color: #86efac;
+  bottom: -200px;
+  right: -200px;
+}
+
+@keyframes pulse {
+  0% { transform: scale(0.9); opacity: 0.3; }
+  100% { transform: scale(1.1); opacity: 0.5; }
+}
+
+/* Card styles */
+.success-card {
+  background-color: #ffffff;
+  padding: 3rem 4rem;
+  border-radius: 2rem;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 10;
+  text-align: center;
+  max-width: 500px;
+  width: 90%;
+}
+
+/* Tick icon wrapper with glow */
+.tick-wrapper {
+  position: relative;
+  margin-bottom: 2rem;
+}
+
+.tick-icon {
+  color: #047857; /* green-700 */
+  width: 120px;
+  height: 120px;
+  animation: bounce 1s infinite alternate;
+}
+
+.tick-glow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background-color: #bbf7d0; /* light green glow */
+  opacity: 0.5;
+  animation: ping 1.5s infinite;
+}
+
+/* Bounce animation */
+@keyframes bounce {
+  0% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-15px) scale(1.05); }
+  100% { transform: translateY(0) scale(1); }
+}
+
+/* Ping animation for glow */
+@keyframes ping {
+  0% { transform: scale(1); opacity: 0.5; }
+  50% { transform: scale(1.2); opacity: 0.3; }
+  100% { transform: scale(1); opacity: 0.5; }
+}
+
+/* Title & Message */
+.success-title {
+  font-size: 3rem;
+  color: #065f46; /* green-800 */
+  margin-bottom: 1rem;
+}
+
+.success-message {
+  font-size: 1.25rem;
+  color: #047857; /* green-700 */
+  margin-bottom: 2.5rem;
+}
+
+/* Button */
+.home-button {
+  padding: 0.8rem 2rem;
+  background-color: #047857;
+  color: white;
+  border: none;
+  border-radius: 9999px;
+  font-size: 1.125rem;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  transition: all 0.3s ease;
+}
+
+.home-button:hover {
+  background-color: #065f46;
+  transform: translateY(-2px);
+}

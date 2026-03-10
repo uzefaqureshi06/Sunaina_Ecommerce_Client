@@ -1,0 +1,196 @@
+/* =============================
+   FOOTER
+============================= */
+
+.footer {
+  background: #ddf6e4;
+  color: #333;
+  margin-top: 16px;
+  border-top: 3px solid #1b5e20;
+}
+
+/* =============================
+   CONTAINER
+============================= */
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* =============================
+   BRAND
+============================= */
+
+.footer-logo img {
+  width: 90px;
+  height: auto;
+}
+
+.footer-text {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #666;
+  line-height: 1.6;
+}
+
+/* =============================
+   HEADINGS
+============================= */
+
+.footer-col h3 {
+  margin-bottom: 14px;
+  font-size: 17px;
+  color: #1b5e20;
+}
+
+/* =============================
+   LINKS
+============================= */
+
+.footer-col a {
+  display: block;
+  color: #555;
+  text-decoration: none;
+  font-size: 14px;
+  margin-bottom: 10px;
+  transition: 0.25s;
+}
+
+.footer-col a:hover {
+  color: #1b5e20;
+  transform: translateX(4px);
+}
+
+/* =============================
+   SOCIAL
+============================= */
+
+.social-links {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.social-links a {
+  font-size: 22px;
+  color: #1b5e20;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  color: #2e7d32;
+  transform: translateY(-4px);
+}
+
+/* =============================
+   CONTACT
+============================= */
+
+.footer-col p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+/* =============================
+   BOTTOM
+============================= */
+
+.footer-bottom {
+  margin-top: 40px;
+  text-align: center;
+  font-size: 13px;
+  color: #777;
+  border-top: 1px solid #e5e5e5;
+  padding-top: 16px;
+}
+
+/* =============================
+   TABLET (≤ 900px)
+============================= */
+
+@media (max-width: 900px) {
+
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+
+}
+
+/* =============================
+   SMALL TABLET (≤ 700px)
+============================= */
+
+@media (max-width: 700px) {
+
+  .footer {
+    padding: 40px 20px 20px;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+  }
+
+  .footer-logo img {
+    width: 80px;
+  }
+
+}
+
+/* =============================
+   MOBILE (≤ 500px)
+============================= */
+
+@media (max-width: 500px) {
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .footer-text {
+    max-width: 320px;
+    margin: 12px auto;
+  }
+
+  .social-links {
+    justify-content: center;
+  }
+
+  .footer-col a:hover {
+    transform: none;
+  }
+
+}
+
+/* =============================
+   VERY SMALL MOBILE (≤ 350px)
+============================= */
+
+@media (max-width: 350px) {
+
+  .footer {
+    padding: 35px 15px 15px;
+  }
+
+  .footer-col h3 {
+    font-size: 16px;
+  }
+
+  .footer-col p,
+  .footer-col a {
+    font-size: 13px;
+  }
+
+  .footer-logo img {
+    width: 70px;
+  }
+
+}

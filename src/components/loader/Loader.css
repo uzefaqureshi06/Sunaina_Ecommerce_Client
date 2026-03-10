@@ -1,0 +1,97 @@
+/* SCREEN */
+
+.loader-wrapper{
+  position:fixed;
+  inset:0;
+  background:#edebebe2;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+}
+
+/* GLASS */
+
+.milk-glass{
+  position:relative;
+  width:90px;
+  height:130px;
+
+  border:4px solid #22c55e;
+  border-top:none;
+
+  border-radius:0 0 25px 25px;
+
+  overflow:hidden;
+  background:rgba(255,255,255,0.2);
+}
+
+/* MILK */
+
+.milk{
+  position:absolute;
+  bottom:0;
+  width:100%;
+  height:0%;
+  background:white;
+
+  animation:fillMilk 3s infinite ease-in-out;
+}
+
+/* MILK WAVE */
+
+.wave{
+  position:absolute;
+  top:-6px;
+  width:200%;
+  height:12px;
+
+  background:white;
+
+  border-radius:40%;
+
+  animation:wave 2s infinite linear;
+}
+
+/* FILL ANIMATION */
+
+@keyframes fillMilk{
+
+  0%{
+    height:0%;
+  }
+
+  50%{
+    height:90%;
+  }
+
+  100%{
+    height:0%;
+  }
+
+}
+
+/* WAVE ANIMATION */
+
+@keyframes wave{
+
+  0%{
+    transform:translateX(0);
+  }
+
+  100%{
+    transform:translateX(-50%);
+  }
+
+}
+
+/* TEXT */
+
+.loader-text{
+  margin-top:22px;
+  font-size:14px;
+  letter-spacing:3px;
+  color:#22c55e;
+  font-weight:600;
+}
+

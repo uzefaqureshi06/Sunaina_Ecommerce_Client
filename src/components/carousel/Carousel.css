@@ -1,0 +1,164 @@
+/* ================= PAGE ================= */
+.page-wrapper {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffffe2;
+  overflow: hidden;
+}
+
+/* ================= HERO SLIDER ================= */
+.hero-slider {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.hero-track {
+  display: flex;
+}
+
+/* ================= HERO SLIDE ================= */
+.hero-slide {
+  width: 100%;
+  min-width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 100px;
+  gap: 40px;
+}
+
+/* ================= TEXT ================= */
+.hero-text {
+  max-width: 50%;
+  margin-top: -10rem;
+}
+
+.hero-text h1 {
+  font-size: 50px; /* slightly bigger */
+  font-weight: 700;
+  color: #4b3f72;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  font-size: 20px; /* slightly bigger */
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+/* ================= BUTTONS ================= */
+.btns {
+  display: flex;
+  gap: 15px;
+}
+
+.primary {
+  background: #6bbf24;
+  border: none;
+  padding: 14px 30px;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.primary:hover {
+  background: #57a71a;
+}
+
+.secondary {
+  background: transparent;
+  border: 2px solid #ddd;
+  padding: 14px 30px;
+  color:black;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.secondary:hover {
+  border-color: #999;
+}
+
+/* ================= IMAGE ================= */
+.hero-image-container {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.hero-image {
+  width: 861px; /* bigger */
+  max-width: 90vw;
+  object-fit: contain;
+  border-radius: 20px;
+}
+
+
+/* ================= TABLET ================= */
+
+@media (max-width: 900px) {
+
+  .hero-slide{
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 40px;
+  }
+
+  .hero-text{
+    max-width: 100%;
+    margin-top: 0;
+  }
+
+  .hero-image-container{
+    justify-content: center;
+  }
+
+  .hero-image{
+    width: 600px;
+  }
+
+  .btns{
+    justify-content: center;
+  }
+
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 600px){
+
+  .hero-slide{
+    padding: 40px 20px;
+    gap: 30px;
+  }
+
+  .hero-text h1{
+    font-size: 32px;
+  }
+
+  .hero-text p{
+    font-size: 16px;
+  }
+
+  .hero-image{
+    width: 100%;
+    max-width: 380px;
+  }
+
+  .btns{
+    flex-direction: column;
+    align-items: center;
+  }
+
+}
+
+
